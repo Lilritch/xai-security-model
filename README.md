@@ -70,7 +70,7 @@ The current classifier achieved 100% accuracy, precision, recall, and F1 on its 
 ### 1. Create the environment
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/xai-security-model.git
+git clone https://github.com/Lilritch/xai-security-model.git
 cd xai-security-model
 python3 -m venv venv
 source venv/bin/activate
