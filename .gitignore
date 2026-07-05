@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+models/*.joblib
+data/*.csv
+plots/*.png
+!plots/shap_summary.png
+.DS_Store
+.vscode/
